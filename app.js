@@ -2,8 +2,8 @@ const { useState } = React;
 const { Calendar, Clock, MapPin, Phone, Mail, User, MessageSquare, Check, X, Smile, Award, Heart, Shield } = lucide;
 
 // ⚠️ IMPORTANTE: Substitua com suas credenciais do Supabase
-const SUPABASE_URL = 'SUA_URL_SUPABASE';
-const SUPABASE_ANON_KEY = 'SUA_CHAVE_PUBLICA_SUPABASE';
+const SUPABASE_URL = 'https://ecvpxrpmzomtihzhbioo.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_m02__d-koXhWxtz0N-zcRA__4xHiUfy';
 
 const DentistWebsite = () => {
   const [currentPage, setCurrentPage] = useState('home');
